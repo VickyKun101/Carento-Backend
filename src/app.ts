@@ -1,0 +1,30 @@
+import express, {type Express} from 'express'
+import cors from 'cors'
+import router from './routes/routes.js'
+import { auditMiddleware } from './middleware/audit.middleware.js'
+
+const app:Express = express()
+
+app.use(express.json())
+app.use(auditMiddleware)
+app.use(cors({
+    origin: "http://localhost:3000",
+    credentials: true,
+}))
+
+app.get('/', (req, res)=> {
+res.json({
+    message: "Express app started succesfully",
+    status:200
+   })
+})
+app.use('/api/v1', router)
+
+export default app;
+
+// Service file communicates with the database
+// route send request to the controller to run bg check and logic
+// cors stands for cross origin resource sharing
+
+
+
