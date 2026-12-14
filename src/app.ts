@@ -5,12 +5,31 @@ import { auditMiddleware } from './middleware/audit.middleware.js'
 
 const app:Express = express()
 
-app.use(express.json())
-app.use(auditMiddleware)
-app.use(cors({
-    origin: "http://localhost:3000",
+const allowedOrigins = [
+  "http://localhost:3000",
+  "https://carento-frontend.vercel.app",
+  process.env.FRONTEND_URL,
+].filter(Boolean) as string[];
+
+app.use(
+  cors({
+    origin: (origin, callback) => {
+      if (!origin || allowedOrigins.includes(origin) || origin.endsWith(".vercel.app")) {
+        callback(null, true);
+      } else {
+        callback(new Error("Not allowed by CORS"));
+      }
+    },
     credentials: true,
-}))
+  })
+);
+
+// app.use(express.json())
+// app.use(auditMiddleware)
+// app.use(cors({
+//     origin: "http://localhost:3000",
+//     credentials: true,
+// }))
 
 app.get('/', (req, res)=> {
 res.json({
