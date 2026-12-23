@@ -140,7 +140,7 @@ const data: SeedVehicle[] = [
          condition: "used", transmission: "manual", fuelType: "petrol",
          mileageKm: 34000, color: "White", seats: 14,
          description: "Roomy 14-seater bus for group trips, tours and team transport.",
-         image: "",
+         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS190B_A0ddvGzLzRybR69MYoIsV60rF3Pnm-1AACdqQ&s=10",
          rent: { dailyRate: 120000, securityDeposit: 150000, rentalType: "self_drive" },
       },
       {
@@ -149,7 +149,7 @@ const data: SeedVehicle[] = [
          condition: "used", transmission: "automatic", fuelType: "petrol",
          mileageKm: 26000, color: "Silver", seats: 5,
          description: "Economical, easy-to-drive compact sedan for daily city use.",
-         image: "",
+         image: "https://d2v1gjawtegg5z.cloudfront.net/posts/preview_images/000/014/729/original/2023_Hyundai_Elantra.jpg?1696952078",
          rent: { dailyRate: 40000, securityDeposit: 40000, rentalType: "self_drive" },
       },
       {
@@ -158,7 +158,7 @@ const data: SeedVehicle[] = [
          condition: "used", transmission: "automatic", fuelType: "diesel",
          mileageKm: 52000, color: "Black", seats: 7,
          description: "Capable seven-seat SUV that handles city streets and long roads with ease.",
-         image: "",
+         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTkBTAQXBD45gey6vD6lauQ6gspodvSCR11LtJ7VKjgw&s=10",
          rent: { dailyRate: 130000, securityDeposit: 150000, rentalType: "self_drive" },
       },
       {
@@ -167,7 +167,7 @@ const data: SeedVehicle[] = [
          condition: "used", transmission: "automatic", fuelType: "electric",
          mileageKm: 20000, color: "Pearl White", seats: 5,
          description: "Quiet, fast and zero-emission electric sedan with low running costs.",
-         image: "",
+         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtGDbc0WWflJD1DRmmtt3J5BLdRQdgMpfndOhB-UZ-6g&s=10",
          rent: { dailyRate: 140000, securityDeposit: 150000, rentalType: "self_drive" },
       },
       {
@@ -176,7 +176,7 @@ const data: SeedVehicle[] = [
          condition: "certified_pre_owned", transmission: "automatic", fuelType: "petrol",
          mileageKm: 15000, color: "Black", seats: 5,
          description: "Flagship luxury sedan with a professional chauffeur for VIP and corporate travel.",
-         image: "",
+         image: "https://i.ytimg.com/vi/KkHcu_JqJMI/maxresdefault.jpg",
          rent: { dailyRate: 250000, securityDeposit: 0, rentalType: "chauffeur" },
       },
       {
@@ -185,7 +185,7 @@ const data: SeedVehicle[] = [
          condition: "used", transmission: "automatic", fuelType: "petrol",
          mileageKm: 61000, color: "White", seats: 8,
          description: "Full-size SUV with seating for eight and plenty of cargo space.",
-         image: "",
+         image: "https://images.squarespace-cdn.com/content/v1/5aac1f6a5cfd796d520a4a7a/8fee8819-6ee3-4ed7-ab9d-0346efbec7d4/DSC04071.jpg?format=2500w",
          rent: { dailyRate: 220000, securityDeposit: 250000, rentalType: "self_drive", minimumRentalDays: 2 },
       },
       {
@@ -194,18 +194,17 @@ const data: SeedVehicle[] = [
          condition: "used", transmission: "automatic", fuelType: "petrol",
          mileageKm: 24000, color: "Red", seats: 4,
          description: "Fun open-top car for scenic drives and weekend getaways.",
-         image: "",
+         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn7VCmA5R11b7m32D6NtDOowPECz5qs5R1Q64xvajRVA&s=10",
          rent: { dailyRate: 110000, securityDeposit: 120000, rentalType: "self_drive" },
       },
-   
-      // ----------------------------- FOR SALE (7) -----------------------------
+
       {
          stockNumber: "CAR-0017",
          make: "Volkswagen", model: "Golf GTI", year: 2021, category: "hatchback",
          condition: "used", transmission: "automatic", fuelType: "petrol",
          mileageKm: 24000, color: "Grey", seats: 5,
          description: "Sporty hot hatch that is practical enough for every day.",
-         image: "",
+         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFMuNI2dAsx6sZ4dzC6oQTSZuaYqWKLsThqmR1ilevuPoPx7q9xkGzaGBf&s=10",
          sale: { price: 22000000 },
       },
       {
@@ -214,7 +213,7 @@ const data: SeedVehicle[] = [
          condition: "used", transmission: "automatic", fuelType: "diesel",
          mileageKm: 29000, color: "Blue", seats: 5,
          description: "Strong double-cab pickup built for work and weekend adventures.",
-         image: "",
+         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR07N6DCuTT4DwK-qV7BBUpd1X6Gt7AvDT4n_scqV58_JYTuEi57lki1IlV&s=10",
          sale: { price: 38000000 },
       },
       {
@@ -223,7 +222,7 @@ const data: SeedVehicle[] = [
          condition: "certified_pre_owned", transmission: "automatic", fuelType: "petrol",
          mileageKm: 27000, color: "White", seats: 5,
          description: "Refined executive sedan that is certified, inspected and ready to drive.",
-         image: "",
+         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdRADvV8ssfqw1t_t_vTzUXjBg5yJAPXOeaReozSh7xJc41OAf3Ze10dDu&s=10",
          sale: { price: 26000000 },
       },
       {
@@ -232,7 +231,7 @@ const data: SeedVehicle[] = [
          condition: "used", transmission: "automatic", fuelType: "petrol",
          mileageKm: 21000, color: "Red", seats: 5,
          description: "Stylish crossover with car-like handling and SUV practicality.",
-         image: "",
+         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUqSsQARLUr0No1a2c0W8GSWMDJvShthjV4WWJeaI7IY8HCCYN25p-khEf&s=10",
          sale: { price: 21000000 },
       },
       {
@@ -241,7 +240,7 @@ const data: SeedVehicle[] = [
          condition: "used", transmission: "automatic", fuelType: "hybrid",
          mileageKm: 47000, color: "Silver", seats: 5,
          description: "Very fuel-efficient hybrid with low running costs.",
-         image: "",
+         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOLrx2h3uRU8_H3CAy0PA8EQ8gqghbXn5PmLuVDTlkPg&s=10",
          sale: { price: 12800000 },
       },
       {
@@ -250,7 +249,7 @@ const data: SeedVehicle[] = [
          condition: "used", transmission: "automatic", fuelType: "petrol",
          mileageKm: 6000, color: "Orange", seats: 2,
          description: "Exotic V10 supercar for those who want to make a statement.",
-         image: "",
+         image: "https://www.lamborghini.com/sites/it-en/files/DAM/lamborghini/facelift_2019/model_detail/huracan/evo/2022/10_06/over/hura_evo_over_01_m.jpg",
          sale: { price: 380000000 },
       },
       {
@@ -259,18 +258,9 @@ const data: SeedVehicle[] = [
          condition: "used", transmission: "automatic", fuelType: "diesel",
          mileageKm: 18000, color: "Green", seats: 5,
          description: "Legendary off-roader that is equally at home on tough terrain and city streets.",
-         image: "",
+         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1XYplwW2aYfC6FCimJ7bUuf7OLyvSzi6KPekUyzebVAfVm9ftEA7Hu7U&s=10",
          sale: { price: 95000000 },
       },
-
-      //   stockNumber: "CAR-0024",
-      //    make: "Land Rover", model: "Defender 110", year: 2022, category: "off-road-4x4",
-      //    condition: "used", transmission: "automatic", fuelType: "diesel",
-      //    mileageKm: 18000, color: "Green", seats: 5,
-      //    description: "Legendary off-roader that is equally at home on tough terrain and city streets.",
-      //    image: "",
-      //    sale: { price: 95000000 },
-      // },
    ]; 
 
 /* ------------------------------ helpers ------------------------------ */
