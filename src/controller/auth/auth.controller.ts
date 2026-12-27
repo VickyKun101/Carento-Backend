@@ -118,7 +118,8 @@ export const ResendRegistrationCodeController = async (req: Request, res: Respon
 export const LoginUserController = async (req: Request, res: Response) => {
   try {
     const email = normalizeEmail(req.body?.email);
-    const { password } = req.body;
+    const password = String(req.body?.password ?? "");
+    if (!email || !password) return res.status(400).send({ message: "Email and password are required", status: false });
     const user = await getUser(email);
     if (!user || !user.passwordHash || !(await bcrypt.compare(password ?? "", user.passwordHash))) return res.status(401).send({ message: "Invalid user credentials", status: false });
     if (!user.emailVerifiedAt) return res.status(403).send({ message: "Please verify your email address before signing in", status: false, code: "EMAIL_NOT_VERIFIED" });

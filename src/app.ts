@@ -31,10 +31,15 @@ app.use(
 //     credentials: true,
 // }))
 
+// Parse JSON request bodies (must come before the routes)
+app.use(express.json())
+app.use(express.urlencoded({ extended: true }))
+
 app.get('/', (req, res)=> {
 res.json({
     message: "Express app started succesfully",
-    status:200
+    status:200,
+    version: "body-fix-2"
    })
 })
 app.use('/api/v1', router)

@@ -74,7 +74,8 @@ export async function createRental(
       const [vehicle] = await tx
          .select()
          .from(vehicles)
-         .where(eq(vehicles.id, listing.vehicleId));
+         .where(eq(vehicles.id, listing.vehicleId))
+         .for("update");
       if (
          !vehicle ||
          !vehicle.isActive ||
